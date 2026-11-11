@@ -8,9 +8,7 @@
     "rails-hotwire-driver@maquina": true,
     "rails-security-auditor@maquina": true,
     "rails-simplifier@maquina": true,
-    "rails-upgrade-assistant@maquina": true,
-    "spec-driven-development@maquina": true,
-    "railscto@anthropic-plugin-directory": true
+    "spec-driven-development@maquina": true
   },
   "extraKnownMarketplaces": {
     "caveman": {
