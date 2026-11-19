@@ -2,9 +2,11 @@
 
 Guidance for AI agents working in this repository.
 
+The app is a fresh Rails 8.1 skeleton with no domain models, routes, or authentication yet (`bcrypt` is commented out in the Gemfile). When authentication is needed, use the Rails 8 generator (`bin/rails generate authentication`), not Devise.
+
 ## Stack
 
-- **Ruby** 4.0.9 (`.ruby-version`), **Rails** 8.1 (`8-1-stable` branch from GitHub)
+- **Ruby** 4.0.10 (`.ruby-version`), **Rails** 8.1 (`8-1-stable` branch from GitHub)
 - **Database:** SQLite (`storage/*.sqlite3`). Production splits into `primary`, `cache`, `queue`, and `cable` databases.
 - **Infrastructure:** Solid Queue (jobs), Solid Cache, Solid Cable — no Redis
 - **Frontend:** Hotwire (Turbo + Stimulus) via importmap — no Node/npm build step
@@ -77,6 +79,7 @@ Vanilla Rails: thin controllers calling a rich domain model.
 
 - Work on a branch. Confirm the commit message with the user before committing.
 - Never use `--no-verify`.
+- Never add a co-author line
 
 ### General instructions
 
@@ -118,7 +121,3 @@ Vanilla Rails: thin controllers calling a rich domain model.
 - Each commit should represent one logical change that could be reverted independently without breaking functionality.
 - Never mix refactoring, formatting, or cleanup changes with new features or bug fixes in the same commit.
 - Order commits logically so each builds on the previous one, making the history readable and bisect-friendly.
-
-## Current state
-
-The app is a fresh Rails 8.1 skeleton with no domain models, routes, or authentication yet (`bcrypt` is commented out in the Gemfile). When authentication is needed, use the Rails 8 generator (`bin/rails generate authentication`), not Devise.
