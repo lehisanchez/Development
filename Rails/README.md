@@ -25,11 +25,11 @@ rbenv init
 ### Install Ruby
 
 ```shell
-RUBY_CONFIGURE_OPTS="--enable-zjit --enable-yjit" rbenv install 4.0.9
+RUBY_CONFIGURE_OPTS="--enable-zjit --enable-yjit" rbenv install 4.0.10
 ```
 
 ```shell
-rbenv global 4.0.9
+rbenv global 4.0.10
 ```
 
 ```shell
@@ -39,13 +39,13 @@ rbenv rehash
 **Check the installation**
 
 ```shell
-ruby -v --zjit
+ruby -v --yjit
 ```
 
 **You should see something like:**
 
 ```shell
-ruby 4.0.9 (2026-10-23 revision 3e93b23afc) +ZJIT +PRISM [arm64-darwin25]
+ruby 4.0.10 (2026-11-19 revision a704b7cd95) +YJIT +PRISM [arm64-darwin27]
 ```
 
 ### Update Ruby Gem Environment
