@@ -16,6 +16,10 @@ end
 get "https://github.com/lehisanchez/Development/raw/refs/heads/main/Rails/Agents/AGENTS.md", "AGENTS.md"
 get "https://github.com/lehisanchez/Development/raw/refs/heads/main/Rails/Agents/STYLE.md", "STYLE.md"
 get "https://github.com/lehisanchez/Development/raw/refs/heads/main/Rails/Agents/Claude/settings.json", ".claude/settings.json"
+get "https://github.com/lehisanchez/Development/raw/refs/heads/main/Agents/TECHNICAL_DOCUMENTATION_WRITING.md", "TECHNICAL_DOCUMENTATION_WRITING.md"
+get "https://github.com/lehisanchez/Development/raw/refs/heads/main/Agents/CONVENTIONAL_COMMITS.md", "CONVENTIONAL_COMMITS.md"
+get "https://github.com/lehisanchez/Development/raw/refs/heads/main/Agents/ACCESSIBILITY_GUIDELINES.md", "ACCESSIBILITY_GUIDELINES.md"
+get "https://github.com/lehisanchez/Development/raw/refs/heads/main/Agents/CHANGELOG_GUIDANCE.md", "CHANGELOG_GUIDANCE.md"
 
 # ---------------------------------------------------------
 # Devcontainer
@@ -60,9 +64,13 @@ if File.exist?(File.join(destination_root, devcontainer_settings))
   # Give the vscode user ownership of the Claude config dir before setup
   gsub_file devcontainer_settings,
     %("postCreateCommand": "bin/setup --skip-server"),
-    %("postCreateCommand": "sudo chown -R vscode:vscode /home/vscode/.claude && bin/setup --skip-server && claude install")
+    %("postCreateCommand": "sudo chown -R vscode:vscode /home/vscode/.claude && gh auth setup-git && bin/setup --skip-server && claude install")
 end
 
+# ---------------------------------------------------------
+# Devcontainer .ENV
+# ---------------------------------------------------------
+file ".devcontainer/.env"
 
 # ---------------------------------------------------------
 # Devcontainer Compose
