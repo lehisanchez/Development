@@ -112,7 +112,7 @@ end
 # ---------------------------------------------------------
 # GIT
 # ---------------------------------------------------------
-append_file '.gitignore', "# Ignore hidden system files\n.DS_Store\nThumbs.db\n"
+append_file '.gitignore', "# Ignore hidden system files\n.DS_Store\nThumbs.db\n\n"
 append_file '.gitignore', "# Ignore SimpleCov files\ncoverage\n"
 
 # ---------------------------------------------------------
