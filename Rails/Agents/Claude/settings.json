@@ -8,7 +8,8 @@
     "rails-hotwire-driver@maquina": true,
     "rails-security-auditor@maquina": true,
     "rails-simplifier@maquina": true,
-    "spec-driven-development@maquina": true
+    "spec-driven-development@maquina": true,
+    "ponytail@ponytail": true,
   },
   "extraKnownMarketplaces": {
     "caveman": {
