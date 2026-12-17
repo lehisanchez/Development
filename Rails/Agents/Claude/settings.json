@@ -1,6 +1,7 @@
 {
   "enabledPlugins": {
     "caveman@caveman": true,
+    "gitkraken-hooks@gitkraken": true,
     "better-stimulus@maquina": true,
     "hotwire-patterns@maquina": true,
     "maquina-ui-standards@maquina": true,
@@ -9,7 +10,7 @@
     "rails-security-auditor@maquina": true,
     "rails-simplifier@maquina": true,
     "spec-driven-development@maquina": true,
-    "ponytail@ponytail": true,
+    "ponytail@ponytail": true
   },
   "extraKnownMarketplaces": {
     "caveman": {
@@ -22,6 +23,18 @@
       "source": {
         "source": "github",
         "repo": "maquina-app/rails-claude-code"
+      }
+    },
+    "gitkraken": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/lsanchez/.claude/plugins/marketplaces/gitkraken"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
       }
     }
   }
