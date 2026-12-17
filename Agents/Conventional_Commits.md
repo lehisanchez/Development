@@ -1,4 +1,4 @@
-# Conventional Commits for this project
+# Conventional Commits
 
 This repository follows **Conventional Commits 1.0.0** (https://www.conventionalcommits.org/en/v1.0.0/).
 Every commit an agent creates MUST follow these rules. Commit history drives changelog generation and
