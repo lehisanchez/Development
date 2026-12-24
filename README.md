@@ -9,3 +9,4 @@ My workbench and tools for application development.
 - [Install Oh My Zsh](https://ohmyz.sh/)
 - [Download Inconsolata for Powerline (font)](https://github.com/powerline/fonts/tree/master/Inconsolata)
 - [Download GitKraken](https://www.gitkraken.com/download)
+- [Install Devcontainer CLI](https://containers.dev/supporting#devcontainer-cli)
