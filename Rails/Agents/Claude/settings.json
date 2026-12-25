@@ -1,7 +1,5 @@
 {
   "enabledPlugins": {
-    "caveman@caveman": true,
-    "gitkraken-hooks@gitkraken": true,
     "better-stimulus@maquina": true,
     "hotwire-patterns@maquina": true,
     "maquina-ui-standards@maquina": true,
@@ -10,32 +8,32 @@
     "rails-security-auditor@maquina": true,
     "rails-simplifier@maquina": true,
     "spec-driven-development@maquina": true,
-    "ponytail@ponytail": true
+    "caveman@caveman": true,
+    "mattpocock-skills@claude-plugins-official": true,
+    "ruby-lsp@claude-plugins-official": true,
+    "frontend-design@anthropic-plugin-directory": true
   },
   "extraKnownMarketplaces": {
-    "caveman": {
-      "source": {
-        "source": "github",
-        "repo": "JuliusBrussee/caveman"
-      }
-    },
     "maquina": {
       "source": {
         "source": "github",
         "repo": "maquina-app/rails-claude-code"
-      }
+      },
+      "autoUpdate": true
     },
-    "gitkraken": {
-      "source": {
-        "source": "directory",
-        "path": "/Users/lsanchez/.claude/plugins/marketplaces/gitkraken"
-      }
-    },
-    "ponytail": {
+    "caveman": {
       "source": {
         "source": "github",
-        "repo": "DietrichGebert/ponytail"
-      }
+        "repo": "JuliusBrussee/caveman"
+      },
+      "autoUpdate": true
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      },
+      "autoUpdate": true
     }
   }
 }
