@@ -1,4 +1,8 @@
 {
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "enabledPlugins": {
     "better-stimulus@maquina": true,
     "hotwire-patterns@maquina": true,
@@ -8,24 +12,18 @@
     "rails-security-auditor@maquina": true,
     "rails-simplifier@maquina": true,
     "spec-driven-development@maquina": true,
-    "caveman@caveman": true,
     "mattpocock-skills@claude-plugins-official": true,
     "ruby-lsp@claude-plugins-official": true,
-    "frontend-design@anthropic-plugin-directory": true,
-    "gitkraken@anthropic-plugin-directory": true
+    "cc-plugin-diff@builtin": false,
+    "cc-plugin-promos@builtin": false,
+    "cc-plugin-plan@builtin": false,
+    "cc-plugin-plugin-authoring@builtin": false
   },
   "extraKnownMarketplaces": {
     "maquina": {
       "source": {
         "source": "github",
         "repo": "maquina-app/rails-claude-code"
-      },
-      "autoUpdate": true
-    },
-    "caveman": {
-      "source": {
-        "source": "github",
-        "repo": "JuliusBrussee/caveman"
       },
       "autoUpdate": true
     },
@@ -36,5 +34,82 @@
       },
       "autoUpdate": true
     }
-  }
+  },
+  "modelSettings": {
+    "claude-opus-5-6": {
+      "effortLevel": "xhigh"
+    }
+  },
+  "tui": "fullscreen",
+  "theme": "auto",
+  "skillOverrides": {
+    "anthropic-skills:computer-use": "off",
+    "anthropic-skills:docs": "off",
+    "anthropic-skills:docx": "off",
+    "anthropic-skills:pdf": "off",
+    "anthropic-skills:pptx": "off",
+    "anthropic-skills:xlsx": "off"
+  },
+  "deniedMcpServers": [
+    {
+      "serverName": "claude.ai Adobe"
+    },
+    {
+      "serverName": "claude.ai Asana"
+    },
+    {
+      "serverName": "claude.ai Atlassian"
+    },
+    {
+      "serverName": "claude.ai Box"
+    },
+    {
+      "serverName": "claude.ai Canva"
+    },
+    {
+      "serverName": "claude.ai Cloudflare"
+    },
+    {
+      "serverName": "claude.ai Figma"
+    },
+    {
+      "serverName": "claude.ai Gmail"
+    },
+    {
+      "serverName": "claude.ai Google Calendar"
+    },
+    {
+      "serverName": "claude.ai Google Docs"
+    },
+    {
+      "serverName": "claude.ai Google Drive"
+    },
+    {
+      "serverName": "claude.ai Google Sheets"
+    },
+    {
+      "serverName": "claude.ai Google Slides"
+    },
+    {
+      "serverName": "claude.ai HubSpot"
+    },
+    {
+      "serverName": "claude.ai Intercom"
+    },
+    {
+      "serverName": "claude.ai Linear"
+    },
+    {
+      "serverName": "claude.ai Notion"
+    },
+    {
+      "serverName": "claude.ai Slack"
+    },
+    {
+      "serverName": "claude.ai Supabase"
+    },
+    {
+      "serverName": "claude.ai monday.com"
+    }
+  ]
 }
