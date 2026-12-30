@@ -133,7 +133,7 @@ Release when the user asks for it. The version and date tell people what is runn
 2. Choose the version from the table above, and tell the user which entries decided it.
 3. Add `## [X.Y.Z] - YYYY-MM-DD` directly below `## [Unreleased]`, so that the entries move under the new version and `Unreleased` is left empty.
 4. At the bottom, point `[unreleased]` at the new tag and add a link for the new version.
-5. Commit, then tag that commit `vX.Y.Z`, matching the prefix of earlier tags. The links work once the tag is pushed.
+5. Commit, then tag the release `vX.Y.Z`, matching the prefix of earlier tags. In [GitFlow](git.md#releases) the tag goes on the merge commit in `main`, not on this commit. The links work once the tag is pushed.
 
 If the project publishes GitHub Releases, copy their text from this file. Releases exist only on GitHub, so `CHANGELOG.md` stays the source.
 
